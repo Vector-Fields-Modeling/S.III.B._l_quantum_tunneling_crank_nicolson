@@ -12,7 +12,7 @@ The script renders a picometer-scale spatial snapshot of the real part of the el
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Discretizes the 1D TDSE $i\hbar \frac{\partial \psi}{\partial t} = \left[-\frac{\hbar^2}{2m_e}\frac{\partial^2}{\partial x^2} + V(x)\right]\psi`$ over $N_x = 2,400$ spatial grid nodes ($x \in [-120, 160]\ \text{pm}$) with a triangular vacuum potential $`V(x) = \max(0, \mathcal{E}_F + \phi_W - e E_{\text{peak}} x)$, advancing 32 steps at $\Delta t = 1.0\ \text{as}$ ($10^{-18}\ \text{s}$).
+* **Mathematical Foundations:** Discretizes the 1D TDSE $i\hbar \frac{\partial \psi}{\partial t} = \left[-\frac{\hbar^2}{2m_e}\frac{\partial^2}{\partial x^2} + V(x)\right]\psi$ over $N_x = 2,400$ spatial grid nodes ($x \in [-120, 160]\ \text{pm}$) with a triangular vacuum potential $`V(x) = \max(0, \mathcal{E}_F + \phi_W - e E_{\text{peak}} x)`$, advancing 32 steps at $\Delta t = 1.0\ \text{as}$ ($10^{-18}\ \text{s}$).
 * **Core Dependencies:** `numpy`, `scipy` (`scipy.sparse.diags`, `scipy.sparse.linalg.splu`), `matplotlib`.
 * **Execution Paradigm:** Builds sparse tridiagonal Crank-Nicolson propagators, pre-factorizes the implicit matrix via sparse LU decomposition (`splu`) for fast time-stepping, integrates transmitted probability density beyond $x_t$, and renders a 300 DPI annotated figure.
 

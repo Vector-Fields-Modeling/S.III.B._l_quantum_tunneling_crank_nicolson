@@ -1,6 +1,6 @@
 # Crank-Nicolson Field Emission — Time-Dependent Quantum Tunneling Simulation
 
-This component implements a **1D time-dependent Schrödinger equation (TDSE) solver** using the unconditionally stable, unitary **Crank-Nicolson finite-difference scheme** to simulate electron wave-packet tunneling from a tungsten cathode ($\phi_W = 4.50\ \text{eV}$, $\mathcal{E}_F = 5.78\ \text{eV}$) under an extreme apex electric field ($E_{\text{peak}} = 5.0 \times 10^{11}\ \text{V/m}$) into ultra-high vacuum (UHV).
+This component implements a **1D time-dependent Schrödinger equation (TDSE) solver** using the unconditionally stable, unitary **Crank-Nicolson finite-difference scheme** to simulate electron wave-packet tunneling from a tungsten cathode ($\phi_W = 4.50\ \text{eV}$, $`\mathcal{E}_F = 5.78\ \text{eV}`$) under an extreme apex electric field ($E_{\text{peak}} = 5.0 \times 10^{11}\ \text{V/m}$) into ultra-high vacuum (UHV).
 
 ## 📊 Visual Output
 
